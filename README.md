@@ -31,7 +31,7 @@ This API follows **Richardson Maturity Model Level 2**:
 | Build | Main JS Bundle | AgentPanel Chunk |
 |---|---|---|
 | Baseline (static import) | 273.83 kB (gzip: 86.56 kB) | — (bundled in main) |
-| Lazy-loaded (`React.lazy` + `Suspense`) | TODO | TODO |
+| Lazy-loaded (`React.lazy` + `Suspense`) | 274.82 kB (gzip: 86.98 kB) | 0.37 kB (gzip: 0.26 kB) (`AgentPanel-Bvv9vYCZ.js`) |
 
 ### Hub Caching (`node-cache`)
 
