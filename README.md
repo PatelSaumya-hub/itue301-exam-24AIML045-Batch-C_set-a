@@ -28,7 +28,10 @@ This API follows **Richardson Maturity Model Level 2**:
 
 ### Code Splitting (Bundle Size)
 
-TODO: Add baseline vs. lazy-loaded AgentPanel bundle sizes.
+| Build | Main JS Bundle | AgentPanel Chunk |
+|---|---|---|
+| Baseline (static import) | 273.83 kB (gzip: 86.56 kB) | — (bundled in main) |
+| Lazy-loaded (`React.lazy` + `Suspense`) | TODO | TODO |
 
 ### Hub Caching (`node-cache`)
 
