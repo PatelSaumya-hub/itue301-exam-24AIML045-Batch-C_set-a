@@ -19,7 +19,10 @@ TODO: Add backend, frontend, MongoDB Atlas, and seed instructions.
 
 ## API & Architecture
 
-TODO: Document Richardson Maturity Model Level 2 details.
+This API follows **Richardson Maturity Model Level 2**:
+- Uses plural resource URIs (`/api/v1/auth`, `/api/v1/hubs`, `/api/v1/parcels`).
+- Uses standard HTTP verbs (`GET`, `POST`, `PATCH`) and semantic status codes (`200`, `201`, `400`, `401`, `403`, `404`, `409`, `500`).
+- Does not include hypermedia/HATEOAS `_links` in responses, so it is Level 2 rather than Level 3.
 
 ## Performance Evidence
 
