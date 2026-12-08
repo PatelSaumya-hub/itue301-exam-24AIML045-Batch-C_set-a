@@ -1,2 +1,5 @@
-# Google App Engine generated folder
+node_modules/
+.env
+dist/
+.DS_Store
 appengine-generated/
